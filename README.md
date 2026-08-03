@@ -65,6 +65,10 @@ Each pillar has a focused, testable hypothesis and is associated with a public O
 Some documents, code, and summaries are generated or enhanced using AI (ChatGPT and Copilot).  
 All AI interventions are transparently tracked and cited according to project protocol.
 
+### Agent Identity and Audit Trail
+
+Codex-generated Linear comments, issue updates, and external-system notes must follow the repository's [Agent Identity and Linear Audit Trail Standard](docs/agent_identity_audit_trail.md). Linear author identity alone is not proof of human approval; approval must be recorded through explicit user text, agreed issue status, or another documented approval gate. Future Linear issues involving agent work should include the [Agent Identity / Audit Trail template](docs/linear_issue_template.md).
+
 ---
 
 ## How to Contribute
