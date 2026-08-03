@@ -65,6 +65,8 @@ Each pillar has a focused, testable hypothesis and is associated with a public O
 Some documents, code, and summaries are generated or enhanced using AI (ChatGPT and Copilot).  
 All AI interventions are transparently tracked and cited according to project protocol.
 
+Codex/Linear agent work must also follow the repository's identity and audit-trail standard in [`docs/governance/codex-linear-audit-trail.md`](docs/governance/codex-linear-audit-trail.md). Future Linear issues that mention or delegate work to Codex should include the reusable [`Agent Identity / Audit Trail`](docs/templates/linear-agent-identity-audit-trail.md) section so reviewers can distinguish human approval, agent recommendation, and agent execution.
+
 ---
 
 ## How to Contribute
